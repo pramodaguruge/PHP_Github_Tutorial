@@ -10,6 +10,8 @@
     $x =5; //global scope
     function my_Test(){
         //Using X in my_Test inside is wrong
+
+        global $x;
         echo "<p>Variable X inside function is: $x </p>";
     }
     my_Test();
